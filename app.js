@@ -283,7 +283,7 @@ async function handleCredentials() {
         window.recaptchaVerifier
       );
 
-      otpHint.textContent = `OTP sent to ${phone}. Enter the 6-digit code.`;
+      otpHint.textContent = `OTP sent to ${phone}. Enter the 6-digit code. Usually it's Your birth year + month. EX: 2001 + 12`;
     } else {
       // Demo mode
       otpHint.textContent = `Demo mode — use OTP: ${DEMO_OTP}`;
