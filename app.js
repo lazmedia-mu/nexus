@@ -39,9 +39,9 @@ const USERS = {
       { service: "Slack Workspace", username: "alice@nexus", password: "Sl@ckTeamPass!" },
     ],
   },
-  bob: {
-    phone: "+94779876543",
-    displayName: "Bob Perera",
+  ashen2: {
+    phone: "+94702888128",
+    displayName: "Administrator",
     passwords: [
       { service: "Team Notion", username: "team@nexus.dev", password: "N0t!0n_Sh@red_2026" },
       { service: "Staging DB", username: "bob_db", password: "Db$Staging_88" },
