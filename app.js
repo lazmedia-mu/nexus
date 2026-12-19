@@ -29,32 +29,45 @@ const CONFIG = {
    Username + exact phone must match. Passwords shown after OTP.
    ============================================================ */
 const USERS = {
-  ashen: {
+  admin_ashen: {
     phone: "+94771070651",
     displayName: "Ashen Atthanayaka",
     passwords: [
-      { service: "Team Notion", username: "team@nexus.dev", password: "N0t!0n_Sh@red_2026" },
-      { service: "AWS Console", username: "alice.admin", password: "AwS#Secure9x" },
-      { service: "GitHub Org", username: "nexus-alice", password: "ghp_demoTokenAlice99" },
-      { service: "Slack Workspace", username: "alice@nexus", password: "Sl@ckTeamPass!" },
+      { service: "Gmail - Media Unit", username: "media.stlazaruschurch01@gmail.com", password: "lazMedia.access@pass" },
+      { service: "Gmail - Web Development", username: "stlazaruskurukulawaofficial@gmail.com", password: "slmc-locale.gm@pass" },
+      { service: "Gmail - Church Official", username: "sanlasarusch1926@gmail.com", password: "lazChurch.access@pass2027" },
+      { service: "Media Facebook", username: "media.stlazaruschurch01@gmail.com", password: "media@slmc-lazPass" },
+      { service: "Media Instagram", username: "church.stlazaruschurch01@gmail.com", password: "secur3.bootlog@pass" },
+      { service: "Website Management", username: "media.stlazaruschurch01@gmail.com", password: "slmc-locale.git@pass", project: "lazmedia-mu" }
     ],
   },
-  ashen2: {
+  ashen: {
     phone: "+94702888128",
     displayName: "Administrator",
     passwords: [
-      { service: "Team Notion", username: "team@nexus.dev", password: "N0t!0n_Sh@red_2026" },
-      { service: "Staging DB", username: "bob_db", password: "Db$Staging_88" },
-      { service: "Figma Team", username: "bob.design", password: "F1gma_Collab#" },
+      { service: "Gmail - Media Unit", username: "media.stlazaruschurch01@gmail.com", password: "lazMedia.access@pass" },
+      { service: "Gmail - Web Development", username: "stlazaruskurukulawaofficial@gmail.com", password: "slmc-locale.gm@pass" },
+      { service: "Gmail - Church Official", username: "sanlasarusch1926@gmail.com", password: "lazChurch.access@pass2027" },
+      { service: "Media Facebook", username: "media.stlazaruschurch01@gmail.com", password: "media@slmc-lazPass" },
+      { service: "Media Instagram", username: "church.stlazaruschurch01@gmail.com", password: "secur3.bootlog@pass" },
+      { service: "Website Management", username: "media.stlazaruschurch01@gmail.com", password: "slmc-locale.git@pass", project: "lazmedia-mu" }
     ],
   },
-  charlie: {
-    phone: "+94770001122",
-    displayName: "Charlie Silva",
+  sevin: {
+    phone: "+94742938247",
+    displayName: "Sevin Wijegunarathne",
     passwords: [
-      { service: "Team Notion", username: "team@nexus.dev", password: "N0t!0n_Sh@red_2026" },
-      { service: "CI / CD Portal", username: "charlie.ci", password: "PipeLine_X9!" },
-      { service: "Monitoring", username: "charlie@ops", password: "Grafana#View" },
+      { service: "Gmail - Media Unit", username: "media.stlazaruschurch01@gmail.com", password: "lazMedia.access@pass" },
+      { service: "Gmail - Church Official", username: "sanlasarusch1926@gmail.com", password: "lazChurch.access@pass2027" },
+      { service: "Media Facebook", username: "media.stlazaruschurch01@gmail.com", password: "media@slmc-lazPass" },
+      { service: "Media Instagram", username: "church.stlazaruschurch01@gmail.com", password: "secur3.bootlog@pass" }
+    ],
+  },
+  arosh: {
+    phone: "+94742845070",
+    displayName: "Arosh Melantha",
+    passwords: [
+      { service: "Gmail - Media Unit", username: "media.stlazaruschurch01@gmail.com", password: "lazMedia.access@pass" }
     ],
   },
 };
