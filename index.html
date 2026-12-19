@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Vault — Shared Access</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Firebase App (compat) -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <!-- LOGIN VIEW -->
+  <div id="login-view" class="view active">
+    <div class="card glass">
+      <div class="logo">
+        <div class="logo-ring"></div>
+        <span class="logo-text">NEXUS</span>
+        <span class="logo-sub">VAULT</span>
+      </div>
+      <p class="tagline">Shared access · Team credentials · Zero trust</p>
+
+      <form id="login-form" autocomplete="off">
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="e.g. alice" required spellcheck="false" />
+        </div>
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="+94771234567" required />
+          <span class="hint">Use E.164 format (country code + number)</span>
+        </div>
+
+        <div id="otp-section" class="otp-section hidden">
+          <div class="field">
+            <label for="otp">One-Time Password</label>
+            <input type="text" id="otp" placeholder="6-digit code" maxlength="6" inputmode="numeric" />
+          </div>
+          <p class="otp-hint" id="otp-hint"></p>
+        </div>
+
+        <div id="recaptcha-container"></div>
+
+        <button type="submit" id="auth-btn" class="btn primary">
+          <span class="btn-text">Continue</span>
+          <span class="btn-loader hidden"></span>
+        </button>
+      </form>
+
+      <p class="status" id="status"></p>
+      <p class="demo-note">
+        Demo mode is active by default. Toggle real Firebase in <code>app.js</code>.
+      </p>
+    </div>
+  </div>
+
+  <!-- VAULT VIEW -->
+  <div id="vault-view" class="view">
+    <header class="vault-header glass">
+      <div class="user-info">
+        <div class="avatar" id="user-avatar">A</div>
+        <div>
+          <h2 id="welcome-name">Welcome</h2>
+          <p id="user-phone" class="muted"></p>
+        </div>
+      </div>
+      <button id="logout-btn" class="btn ghost">Sign out</button>
+    </header>
+
+    <main class="vault-main">
+      <div class="section-header">
+        <h3>Shared Credentials</h3>
+        <p class="muted">Visible only to authorized teammates</p>
+      </div>
+
+      <div id="password-list" class="password-grid">
+        <!-- filled by JS -->
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
